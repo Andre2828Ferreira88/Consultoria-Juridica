@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lex Consultoria Jurídica</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Cursor personalizado -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">LEX</div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Partículas de fundo -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-lex">Lex</span>
+        <span class="logo-sub">Consultoria Jurídica</span>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Início</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre nós</a></li>
+        <li class="has-dropdown">
+          <a href="#areas" class="nav-link">Áreas <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown">
+            <li><a href="#areas">Direito Civil</a></li>
+            <li><a href="#areas">Direito Trabalhista</a></li>
+            <li><a href="#areas">Direito Empresarial</a></li>
+            <li><a href="#areas">Direito Tributário</a></li>
+          </ul>
+        </li>
+        <li><a href="#cases" class="nav-link">Cases</a></li>
+        <li><a href="#contato" class="nav-link nav-cta">Contato</a></li>
+      </ul>
+      <div class="nav-social">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-gradient"></div>
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-up">⚖️ Excelência em Direito</div>
+      <h1 class="hero-title">
+        <span class="hero-line animate-fade-up delay-1">Seja bem-vindo à</span>
+        <span class="hero-line highlight animate-fade-up delay-2">Lex Consultoria!</span>
+      </h1>
+      <p class="hero-subtitle animate-fade-up delay-3">
+        Aqui, nós transformamos seus direitos em resultados concretos.
+      </p>
+      <div class="hero-actions animate-fade-up delay-4">
+        <a href="#sobre" class="btn btn-primary">Saiba Mais</a>
+        <a href="#contato" class="btn btn-outline">Fale conosco</a>
+      </div>
+      <div class="hero-stats animate-fade-up delay-5">
+        <div class="stat"><span class="stat-num" data-target="1200">0</span><span>+</span><p>Casos Resolvidos</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="15">0</span><span>+</span><p>Anos de Experiência</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="98">0</span><span>%</span><p>Taxa de Sucesso</p></div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Role para baixo</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- SOBRE NÓS -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-image-col reveal-left">
+          <div class="sobre-img-wrapper">
+            <div class="sobre-img-placeholder">
+              <i class="fas fa-balance-scale"></i>
+              <div class="img-ring ring-1"></div>
+              <div class="img-ring ring-2"></div>
+              <div class="img-ring ring-3"></div>
+            </div>
+            <div class="sobre-badge-float">
+              <i class="fas fa-award"></i>
+              <div>
+                <strong>OAB Certificado</strong>
+                <span>Escritório Premiado</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="sobre-text-col reveal-right">
+          <div class="section-tag">Sobre Nós</div>
+          <h2 class="section-title">Mais de 15 anos defendendo seus direitos</h2>
+          <p class="sobre-desc">
+            Somos um escritório de consultoria jurídica comprometido com resultados. Nossa equipe de advogados especializados atua com ética, transparência e dedicação para cada cliente.
+          </p>
+          <div class="sobre-features">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+              <div><strong>Proteção Total</strong><p>Defesa completa dos seus interesses</p></div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+              <div><strong>Atendimento Personalizado</strong><p>Cada caso tratado com exclusividade</p></div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+              <div><strong>Resultados Comprovados</strong><p>Histórico de sucesso comprovado</p></div>
+            </div>
+          </div>
+          <a href="#contato" class="btn btn-primary">Agende uma consulta</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÁREAS DE ATUAÇÃO -->
+  <section class="areas" id="areas">
+    <div class="areas-bg-text">LEX</div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag">Nossas Especialidades</div>
+        <h2 class="section-title">Áreas de Atuação</h2>
+        <p>Oferecemos soluções jurídicas completas para pessoas físicas e empresas.</p>
+      </div>
+      <div class="areas-grid">
+        <div class="area-card reveal-up" data-delay="0">
+          <div class="area-icon"><i class="fas fa-user-tie"></i></div>
+          <h3>Direito Civil</h3>
+          <p>Contratos, indenizações, família e sucessões com expertise comprovada.</p>
+          <a href="#contato" class="area-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+          <div class="area-card-bg"></div>
+        </div>
+        <div class="area-card reveal-up" data-delay="100">
+          <div class="area-icon"><i class="fas fa-hard-hat"></i></div>
+          <h3>Direito Trabalhista</h3>
+          <p>Defesa de trabalhadores e empresas em relações laborais e rescisões.</p>
+          <a href="#contato" class="area-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+          <div class="area-card-bg"></div>
+        </div>
+        <div class="area-card reveal-up" data-delay="200">
+          <div class="area-icon"><i class="fas fa-building"></i></div>
+          <h3>Direito Empresarial</h3>
+          <p>Constituição, contratos societários e recuperação judicial de empresas.</p>
+          <a href="#contato" class="area-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+          <div class="area-card-bg"></div>
+        </div>
+        <div class="area-card reveal-up" data-delay="300">
+          <div class="area-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+          <h3>Direito Tributário</h3>
+          <p>Planejamento fiscal, defesa administrativa e judicial tributária.</p>
+          <a href="#contato" class="area-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+          <div class="area-card-bg"></div>
+        </div>
+        <div class="area-card reveal-up" data-delay="400">
+          <div class="area-icon"><i class="fas fa-home"></i></div>
+          <h3>Direito Imobiliário</h3>
+          <p>Compra, venda, locação e regularização de imóveis com segurança.</p>
+          <a href="#contato" class="area-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+          <div class="area-card-bg"></div>
+        </div>
+        <div class="area-card reveal-up" data-delay="500">
+          <div class="area-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Direito Digital</h3>
+          <p>LGPD, crimes digitais e proteção de dados no ambiente virtual.</p>
+          <a href="#contato" class="area-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+          <div class="area-card-bg"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES / DEPOIMENTOS -->
+  <section class="cases" id="cases">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag">Resultados Reais</div>
+        <h2 class="section-title">Cases de Sucesso</h2>
+      </div>
+      <div class="cases-grid">
+        <div class="case-card reveal-up" data-delay="0">
+          <div class="case-quote"><i class="fas fa-quote-left"></i></div>
+          <p>"A Lex resolveu meu processo trabalhista em tempo recorde. Equipe extremamente competente e atenciosa."</p>
+          <div class="case-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Carlos Eduardo</strong>
+              <span>Engenheiro, São Paulo</span>
+            </div>
+          </div>
+          <div class="case-result"><span>Ganhou</span> R$ 87.000 em indenização</div>
+        </div>
+        <div class="case-card featured reveal-up" data-delay="150">
+          <div class="case-quote"><i class="fas fa-quote-left"></i></div>
+          <p>"Profissionalismo e dedicação impecáveis. Conseguiram reverter uma situação que parecia impossível para minha empresa."</p>
+          <div class="case-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Ana Paula Martins</strong>
+              <span>CEO, TechBrasil</span>
+            </div>
+          </div>
+          <div class="case-result"><span>Economizou</span> R$ 340.000 em tributação</div>
+        </div>
+        <div class="case-card reveal-up" data-delay="300">
+          <div class="case-quote"><i class="fas fa-quote-left"></i></div>
+          <p>"Consultoria jurídica de alto nível. Meu contrato imobiliário foi revisado e evitei um grande prejuízo."</p>
+          <div class="case-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Roberto Lima</strong>
+              <span>Empresário, RJ</span>
+            </div>
+          </div>
+          <div class="case-result"><span>Evitou</span> R$ 120.000 em perdas</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE -->
+  <section class="equipe" id="equipe">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag">Nosso Time</div>
+        <h2 class="section-title">Conheça Nossa Equipe</h2>
+      </div>
+      <div class="equipe-grid">
+        <div class="membro reveal-up" data-delay="0">
+          <div class="membro-avatar"><i class="fas fa-user-tie"></i><div class="membro-ring"></div></div>
+          <h4>Dr. Ricardo Alves</h4>
+          <span>Sócio Fundador</span>
+          <p>Especialista em Direito Civil e Empresarial com 20 anos de experiência.</p>
+          <div class="membro-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="membro reveal-up" data-delay="150">
+          <div class="membro-avatar"><i class="fas fa-user-tie"></i><div class="membro-ring"></div></div>
+          <h4>Dra. Fernanda Costa</h4>
+          <span>Sócia – Trabalhista</span>
+          <p>Referência em Direito do Trabalho e processos coletivos no Brasil.</p>
+          <div class="membro-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="membro reveal-up" data-delay="300">
+          <div class="membro-avatar"><i class="fas fa-user-tie"></i><div class="membro-ring"></div></div>
+          <h4>Dr. Marcos Pereira</h4>
+          <span>Especialista Tributário</span>
+          <p>Consultor fiscal com histórico de grandes reduções tributárias.</p>
+          <div class="membro-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="membro reveal-up" data-delay="450">
+          <div class="membro-avatar"><i class="fas fa-user-tie"></i><div class="membro-ring"></div></div>
+          <h4>Dra. Juliana Santos</h4>
+          <span>Direito Digital</span>
+          <p>Pioneira em LGPD e proteção de dados no cenário jurídico nacional.</p>
+          <div class="membro-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-shapes">
+      <div class="cta-shape cta-shape-1"></div>
+      <div class="cta-shape cta-shape-2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content reveal-up">
+        <h2>Precisa de ajuda jurídica?</h2>
+        <p>Agende agora uma consulta gratuita com nossos especialistas.</p>
+        <a href="#contato" class="btn btn-white">Consulta Gratuita <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato" id="contato">
+    <div class="container">
+      <div class="contato-grid">
+        <div class="contato-info reveal-left">
+          <div class="section-tag">Fale Conosco</div>
+          <h2 class="section-title">Entre em Contato</h2>
+          <p>Estamos prontos para ouvir seu caso e oferecer a melhor solução jurídica para você.</p>
+          <div class="contato-items">
+            <div class="contato-item">
+              <div class="contato-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div><strong>Endereço</strong><span>Av. Paulista, 1000 - Bela Vista, São Paulo - SP</span></div>
+            </div>
+            <div class="contato-item">
+              <div class="contato-icon"><i class="fas fa-phone-alt"></i></div>
+              <div><strong>Telefone</strong><span>(11) 99999-0000</span></div>
+            </div>
+            <div class="contato-item">
+              <div class="contato-icon"><i class="fas fa-envelope"></i></div>
+              <div><strong>E-mail</strong><span>contato@lexconsultoria.com.br</span></div>
+            </div>
+            <div class="contato-item">
+              <div class="contato-icon"><i class="fas fa-clock"></i></div>
+              <div><strong>Horário</strong><span>Seg–Sex: 8h–18h | Sáb: 9h–13h</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="contato-form-col reveal-right">
+          <form class="contato-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" placeholder="Seu nome" required />
+                <span class="form-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="seu@email.com" required />
+                <span class="form-error"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="area">Área de interesse</label>
+              <select id="area">
+                <option value="">Selecione uma área</option>
+                <option>Direito Civil</option>
+                <option>Direito Trabalhista</option>
+                <option>Direito Empresarial</option>
+                <option>Direito Tributário</option>
+                <option>Direito Imobiliário</option>
+                <option>Direito Digital</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" rows="5" placeholder="Descreva brevemente seu caso..." required></textarea>
+              <span class="form-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Enviar Mensagem</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Mensagem enviada com sucesso! Entraremos em contato em breve.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">Lex <span>Jurídica</span></div>
+            <p>Transformando direitos em resultados há mais de 15 anos.</p>
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+              <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h5>Navegação</h5>
+            <ul>
+              <li><a href="#home">Início</a></li>
+              <li><a href="#sobre">Sobre nós</a></li>
+              <li><a href="#areas">Áreas</a></li>
+              <li><a href="#cases">Cases</a></li>
+              <li><a href="#contato">Contato</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h5>Áreas de Atuação</h5>
+            <ul>
+              <li><a href="#">Direito Civil</a></li>
+              <li><a href="#">Direito Trabalhista</a></li>
+              <li><a href="#">Direito Empresarial</a></li>
+              <li><a href="#">Direito Tributário</a></li>
+              <li><a href="#">Direito Digital</a></li>
+            </ul>
+          </div>
+          <div class="footer-newsletter">
+            <h5>Newsletter Jurídica</h5>
+            <p>Receba atualizações e dicas jurídicas gratuitamente.</p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Seu e-mail" />
+              <button><i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Lex Consultoria Jurídica. Todos os direitos reservados.</p>
+        <p>OAB/SP nº 000.000 | Desenvolvido com ❤️</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/5511999990000" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Fale conosco!</span>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
